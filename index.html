@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bac Tracker — Organise tes révisions. Réussis ton bac.</title>
+    <meta name="description" content="Bac Tracker est ton assistant intelligent pour planifier, réviser et progresser efficacement vers la réussite du baccalauréat.">
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- AOS Animations -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/legal.css">
+</head>
+<body>
+    <!-- Animated background blobs -->
+    <div class="bg-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero-section" class="nav-logo">
+                <img src="images/logo.png" alt="Bac Tracker logo">
+                <span>Bac Tracker</span>
+            </a>
+            <nav class="nav-links" aria-label="Navigation principale">
+                <a href="#features-section">Fonctionnalités</a>
+                <a href="#ai-section">IA</a>
+                <a href="#analytics-section">Analytics</a>
+                <a href="#how-section">Comment ça marche</a>
+                <a href="#pricing-section">Tarifs</a>
+            </nav>
+            <a href="#cta-section" class="btn btn-primary btn-sm nav-cta">
+                <i class="fa-solid fa-rocket"></i> Commencer
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-text" data-aos="fade-right">
+                <div class="hero-badge">
+                    <span class="dot"></span> Nouveauté · Spécial Bac Algérie 2026
+                </div>
+                <h1 class="hero-title">
+                    Organise tes révisions.
+                    <span class="gradient-text">Réussis ton bac.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Bac Tracker est ton assistant intelligent pour planifier, réviser
+                    et progresser efficacement — propulsé par l'IA.
+                </p>
+                <div class="hero-cta">
+                    <a href="#cta-section" class="btn btn-primary">
+                        <i class="fa-solid fa-bolt"></i> Commencer maintenant
+                    </a>
+                    <a href="https://wa.me/213663507795" target="_blank" rel="noopener" class="btn btn-ghost">
+                        <i class="fa-brands fa-whatsapp"></i> Accéder via WhatsApp
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>+12 000</strong>
+                        <span>Étudiants actifs</span>
+                    </div>
+                    <div class="stat">
+                        <strong>98%</strong>
+                        <span>Satisfaction</span>
+                    </div>
+                    <div class="stat">
+                        <strong>+30%</strong>
+                        <span>Productivité</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3D Mockup Dashboard -->
+            <div class="hero-mockup" data-aos="fade-left" data-aos-delay="200">
+                <div class="mockup-card mockup-main floating">
+                    <div class="mockup-header">
+                        <div class="mock-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mock-title">
+                            <i class="fa-solid fa-graduation-cap"></i> Mon Tableau de bord
+                        </div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mock-row">
+                            <div class="mock-stat purple">
+                                <i class="fa-solid fa-fire"></i>
+                                <div>
+                                    <strong>14</strong>
+                                    <span>Streak</span>
+                                </div>
+                            </div>
+                            <div class="mock-stat blue">
+                                <i class="fa-solid fa-clock"></i>
+                                <div>
+                                    <strong>3h 42</strong>
+                                    <span>Aujourd'hui</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mock-progress">
+                            <div class="prog-row">
+                                <span>Mathématiques</span>
+                                <span>78%</span>
+                            </div>
+                            <div class="prog-bar"><div style="width:78%"></div></div>
+                            <div class="prog-row">
+                                <span>Physique</span>
+                                <span>62%</span>
+                            </div>
+                            <div class="prog-bar"><div style="width:62%; background: linear-gradient(90deg,#6366f1,#22d3ee)"></div></div>
+                            <div class="prog-row">
+                                <span>Sciences Naturelles</span>
+                                <span>91%</span>
+                            </div>
+                            <div class="prog-bar"><div style="width:91%; background: linear-gradient(90deg,#10b981,#22d3ee)"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mockup-card mockup-mini floating-slow">
+                    <i class="fa-solid fa-chart-line gradient-text"></i>
+                    <div>
+                        <strong>+24%</strong>
+                        <span>Cette semaine</span>
+                    </div>
+                </div>
+
+                <div class="mockup-card mockup-mini2 floating-fast">
+                    <div class="ai-bubble-mini">
+                        <i class="fa-solid fa-robot"></i>
+                        <span>Quiz prêt ✨</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="container">
+            <p>Conçu pour les bacheliers de toutes les filières · Sciences · Maths · Lettres · Gestion · Langues</p>
+        </div>
+    </section>
+
+    <!-- PROBLÈME → SOLUTION -->
+    <section class="problem-solution" id="problem-section">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Pourquoi Bac Tracker ?</span>
+                <h2>Du chaos à la clarté <span class="gradient-text">en quelques clics</span></h2>
+                <p class="lead">On a transformé les obstacles les plus courants en super-pouvoirs.</p>
+            </div>
+
+            <div class="ps-grid">
+                <div class="ps-card problem-card" data-aos="fade-right">
+                    <div class="ps-header">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <h3>Le problème</h3>
+                    </div>
+                    <ul>
+                        <li><i class="fa-solid fa-xmark"></i> Manque d'organisation et procrastination</li>
+                        <li><i class="fa-solid fa-xmark"></i> Perte de temps entre les matières</li>
+                        <li><i class="fa-solid fa-xmark"></i> Difficulté à trouver les bonnes ressources</li>
+                        <li><i class="fa-solid fa-xmark"></i> Aucune visibilité sur la progression</li>
+                    </ul>
+                </div>
+
+                <div class="ps-arrow" aria-hidden="true">
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                </div>
+
+                <div class="ps-card solution-card" data-aos="fade-left">
+                    <div class="ps-header">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <h3>La solution</h3>
+                    </div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Planning intelligent et adaptatif</li>
+                        <li><i class="fa-solid fa-check"></i> Ressources centralisées et fiables</li>
+                        <li><i class="fa-solid fa-check"></i> Suivi de progression en temps réel</li>
+                        <li><i class="fa-solid fa-check"></i> Motivation quotidienne avec les streaks</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FONCTIONNALITÉS -->
+    <section class="features" id="features-section">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Fonctionnalités</span>
+                <h2>Tout ce qu'il te faut pour <span class="gradient-text">cartonner au bac</span></h2>
+                <p class="lead">Une suite complète pensée pour les bacheliers exigeants.</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon icon-purple">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </div>
+                    <h3>Planning intelligent</h3>
+                    <p>Un emploi du temps généré automatiquement selon ta filière, ton niveau et tes objectifs.</p>
+                </article>
+
+                <article class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon icon-blue">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3>Suivi de progression</h3>
+                    <p>Visualise tes progrès matière par matière et identifie tes points faibles instantanément.</p>
+                </article>
+
+                <article class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon icon-green">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3>Ressources des meilleurs profs</h3>
+                    <p>Cours, exercices et corrigés sélectionnés par les meilleurs enseignants d'Algérie.</p>
+                </article>
+
+                <article class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon icon-pink">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3>Assistant IA</h3>
+                    <p>Résumés automatiques, quiz personnalisés et flashcards générés en quelques secondes.</p>
+                </article>
+
+                <article class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon icon-orange">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+                    <h3>Streak & motivation</h3>
+                    <p>Garde le rythme avec un système de streaks, badges et défis quotidiens motivants.</p>
+                </article>
+
+                <article class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon icon-cyan">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3>Objectifs personnalisés</h3>
+                    <p>Définis ta moyenne cible et reçois un plan adapté pour l'atteindre sereinement.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- IA SECTION -->
+    <section class="ai-section" id="ai-section">
+        <div class="container ai-grid">
+            <div class="ai-text" data-aos="fade-right">
+                <span class="eyebrow">Intelligence Artificielle</span>
+                <h2>Ton tuteur IA, <span class="gradient-text">disponible 24/7</span></h2>
+                <p class="lead">Pose une question, reçois un résumé, génère un quiz ou des flashcards en un clin d'œil.</p>
+                <ul class="ai-features">
+                    <li><i class="fa-solid fa-wand-magic-sparkles"></i> Résumé de cours instantané</li>
+                    <li><i class="fa-solid fa-circle-question"></i> Quiz automatique adapté à ton niveau</li>
+                    <li><i class="fa-solid fa-clone"></i> Flashcards intelligentes pour mémoriser</li>
+                    <li><i class="fa-solid fa-language"></i> Réponses en français et arabe</li>
+                </ul>
+            </div>
+
+            <div class="ai-chat glass" data-aos="fade-left">
+                <div class="chat-header">
+                    <div class="chat-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <strong>Bac AI</strong>
+                        <span class="online">● En ligne</span>
+                    </div>
+                </div>
+                <div class="chat-body" id="chatBody">
+                    <div class="bubble user">
+                        Peux-tu me résumer le chapitre des fonctions logarithmes ?
+                    </div>
+                    <div class="bubble bot">
+                        <strong>Résumé — Fonctions logarithmes 📘</strong><br>
+                        • ln(x) est définie pour x &gt; 0<br>
+                        • ln(ab) = ln(a) + ln(b)<br>
+                        • Dérivée : (ln(x))' = 1/x<br>
+                        Veux-tu un quiz pour t'entraîner ?
+                    </div>
+                    <div class="bubble user">
+                        Oui, génère 3 questions ✨
+                    </div>
+                    <div class="bubble bot typing" id="typingBubble">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" placeholder="Pose ta question..." aria-label="Message">
+                    <button aria-label="Envoyer"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANALYTICS -->
+    <section class="analytics" id="analytics-section">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Analytics</span>
+                <h2>Des données <span class="gradient-text">qui parlent vraiment</span></h2>
+                <p class="lead">Comprends comment tu progresses, où concentrer tes efforts et combien de temps tu études.</p>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="analytic-card glass" data-aos="fade-up">
+                    <div class="analytic-head">
+                        <h3><i class="fa-solid fa-arrow-trend-up"></i> Progression globale</h3>
+                        <span class="pill green">+18%</span>
+                    </div>
+                    <div class="chart-wrap"><canvas id="progressChart"></canvas></div>
+                </div>
+
+                <div class="analytic-card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="analytic-head">
+                        <h3><i class="fa-solid fa-layer-group"></i> Par discipline</h3>
+                        <span class="pill purple">6 matières</span>
+                    </div>
+                    <div class="chart-wrap"><canvas id="disciplineChart"></canvas></div>
+                </div>
+
+                <div class="analytic-card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="analytic-head">
+                        <h3><i class="fa-solid fa-clock"></i> Temps d'étude</h3>
+                        <span class="pill blue">28h / sem</span>
+                    </div>
+                    <div class="chart-wrap"><canvas id="timeChart"></canvas></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMENT ÇA MARCHE -->
+    <section class="how-it-works" id="how-section">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Comment ça marche</span>
+                <h2>Démarrer en <span class="gradient-text">moins de 2 minutes</span></h2>
+                <p class="lead">4 étapes simples pour transformer ton année.</p>
+            </div>
+
+            <div class="steps">
+                <div class="step" data-aos="fade-up">
+                    <div class="step-num">01</div>
+                    <i class="fa-solid fa-user-plus step-icon"></i>
+                    <h3>Inscription rapide</h3>
+                    <p>Crée ton compte en 30 secondes via WhatsApp ou email.</p>
+                </div>
+                <div class="step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-num">02</div>
+                    <i class="fa-solid fa-graduation-cap step-icon"></i>
+                    <h3>Choix de la filière</h3>
+                    <p>Sciences, Maths, Lettres, Gestion, Langues — on s'adapte à toi.</p>
+                </div>
+                <div class="step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-num">03</div>
+                    <i class="fa-solid fa-bullseye step-icon"></i>
+                    <h3>Définis tes objectifs</h3>
+                    <p>Indique ta moyenne cible et tes priorités matière par matière.</p>
+                </div>
+                <div class="step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-num">04</div>
+                    <i class="fa-solid fa-calendar-check step-icon"></i>
+                    <h3>Planning automatique</h3>
+                    <p>Reçois ton emploi du temps personnalisé et commence à réviser.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing-section">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Tarifs</span>
+                <h2>Investis dans <span class="gradient-text">ta réussite</span></h2>
+                <p class="lead">Des formules simples et accessibles pour tous les bacheliers. Sans frais cachés, sans engagement.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Plan Sprint -->
+                <article class="price-card" data-aos="fade-up">
+                    <div class="price-badge-top">
+                        <i class="fa-solid fa-bolt"></i> Sprint Final
+                    </div>
+                    <h3 class="price-name">Pack 2 mois</h3>
+                    <p class="price-tag-desc">Pour les 2 derniers mois avant le bac</p>
+                    <div class="price-amount">
+                        <span class="amount">500</span>
+                        <span class="currency">DA</span>
+                    </div>
+                    <p class="price-period">Paiement unique · 2 mois d'accès</p>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check"></i> Accès complet à la plateforme</li>
+                        <li><i class="fa-solid fa-check"></i> Planning intelligent personnalisé</li>
+                        <li><i class="fa-solid fa-check"></i> Assistant IA (résumés, quiz, flashcards)</li>
+                        <li><i class="fa-solid fa-check"></i> Ressources des meilleurs profs</li>
+                        <li><i class="fa-solid fa-check"></i> Suivi de progression en temps réel</li>
+                        <li><i class="fa-solid fa-check"></i> Support WhatsApp prioritaire</li>
+                    </ul>
+                    <a href="https://wa.me/213663507795?text=Salam%2C%20je%20souhaite%20m'abonner%20au%20Pack%202%20mois%20(500%20DA)%20de%20Bac%20Tracker" target="_blank" rel="noopener" class="btn btn-ghost btn-block">
+                        <i class="fa-brands fa-whatsapp"></i> S'abonner via WhatsApp
+                    </a>
+                </article>
+
+                <!-- Plan Annuel - Featured -->
+                <article class="price-card price-featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="price-popular">⭐ Le plus populaire</div>
+                    <div class="price-badge-top">
+                        <i class="fa-solid fa-crown"></i> Année complète
+                    </div>
+                    <h3 class="price-name">Pack Annuel</h3>
+                    <p class="price-tag-desc">Toute l'année scolaire avec toi</p>
+                    <div class="price-amount">
+                        <span class="amount">3 500</span>
+                        <span class="currency">DA</span>
+                    </div>
+                    <p class="price-period">Paiement unique · 12 mois d'accès</p>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check"></i> <strong>Tout du Pack 2 mois inclus</strong></li>
+                        <li><i class="fa-solid fa-check"></i> Accès illimité pendant 1 an</li>
+                        <li><i class="fa-solid fa-check"></i> Planning long terme adaptatif</li>
+                        <li><i class="fa-solid fa-check"></i> Toutes les matières & filières</li>
+                        <li><i class="fa-solid fa-check"></i> Badges, streaks & défis exclusifs</li>
+                        <li><i class="fa-solid fa-check"></i> Analytics avancées et bilans mensuels</li>
+                        <li><i class="fa-solid fa-check"></i> Mises à jour & nouveautés gratuites</li>
+                    </ul>
+                    <a href="https://wa.me/213663507795?text=Salam%2C%20je%20souhaite%20m'abonner%20au%20Pack%20Annuel%20(3500%20DA)%20de%20Bac%20Tracker" target="_blank" rel="noopener" class="btn btn-primary btn-block">
+                        <i class="fa-brands fa-whatsapp"></i> S'abonner maintenant
+                    </a>
+                    <p class="price-save">💰 Économise <strong>~70%</strong> vs paiement mensuel</p>
+                </article>
+            </div>
+
+            <div class="pricing-info" data-aos="fade-up">
+                <div class="info-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <strong>Paiement sécurisé</strong>
+                        <span>Confirmation et activation via WhatsApp</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <div>
+                        <strong>Support 7j/7</strong>
+                        <span>Une équipe à ton écoute en français et en arabe</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <div>
+                        <strong>Multi-appareils</strong>
+                        <span>Téléphone, tablette, ordinateur — partout avec toi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final" id="cta-section">
+        <div class="container">
+            <div class="cta-card glass" data-aos="zoom-in">
+                <div class="cta-glow"></div>
+                <span class="eyebrow light">Prêt à briller au bac ?</span>
+                <h2>Passe au niveau supérieur et organise tes études <span class="gradient-text">intelligemment</span></h2>
+                <p>Rejoins des milliers de bacheliers qui transforment leurs révisions avec Bac Tracker.</p>
+                <div class="cta-buttons">
+                    <a href="#pricing-section" class="btn btn-primary btn-lg">
+                        <i class="fa-solid fa-rocket"></i> Voir les tarifs
+                    </a>
+                    <a href="https://wa.me/213663507795" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+                        <i class="fa-brands fa-whatsapp"></i> 0663 50 77 95
+                    </a>
+                </div>
+                <small class="cta-note">✨ À partir de 500 DA · Activation rapide via WhatsApp · Support 7j/7</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#hero-section" class="nav-logo">
+                    <img src="images/logo.png" alt="Bac Tracker logo">
+                    <span>Bac Tracker</span>
+                </a>
+                <p>L'assistant intelligent qui aide les bacheliers algériens à réussir leur année.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Produit</h4>
+                <a href="#features-section">Fonctionnalités</a>
+                <a href="#ai-section">Assistant IA</a>
+                <a href="#analytics-section">Analytics</a>
+                <a href="#pricing-section">Tarifs</a>
+                <a href="#how-section">Comment ça marche</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <a href="https://wa.me/213663507795" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> 0663 50 77 95</a>
+                <a href="mailto:contact@bactracker.dz"><i class="fa-solid fa-envelope"></i> contact@bactracker.dz</a>
+                <a href="#"><i class="fa-solid fa-location-dot"></i> Algérie</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Légal</h4>
+                <a href="legal.html">Mentions légales</a>
+                <a href="privacy.html">Confidentialité</a>
+                <a href="terms.html">CGU</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="#" data-cookie-settings><i class="fa-solid fa-cookie-bite"></i> Gérer mes cookies</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Bac Tracker · Tous droits réservés · Fait avec <i class="fa-solid fa-heart"></i> en Algérie</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cookies.js"></script>
+</body>
+</html>
